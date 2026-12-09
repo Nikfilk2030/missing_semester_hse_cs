@@ -152,7 +152,7 @@ flowchart TD
 
 | Сервис | Команда |
 | --- | --- |
-| web приложение(8 баллов) | docker pull cr.yandex/crpnt321eg8cp4nfqpo0/cloud-hw4-api:sha256:156cea274a4cd33b83021f6591b0e46c98a821364facebebea4b8ea8f7e6e11d |
-| worker(10 баллов) | docker pull cr.yandex/crpnt321eg8cp4nfqpo0/cloud-hw4-worker:sha256:90bd82f6d9472e3525ab20e3647315988ef89cb1741517bcd5b3952cee479733 |
-| API(10 баллов) | cr.yandex/crpnt321eg8cp4nfqpo0/cloud-hw4-api:sha256:156cea274a4cd33b83021f6591b0e46c98a821364facebebea4b8ea8f7e6e11d |
-| Генератор нагрузки(10 баллов) | docker pull cr.yandex/crpnt321eg8cp4nfqpo0/cloud-hw4-load:sha256:f500f8b8b3af6100f0d620161b1601d71ebdf2f07cbc09d8e440355522c5fbdc |
+| web приложение(8 баллов) | docker pull cr.yandex/crpnt321eg8cp4nfqpo0/cloud-hw4-web:sha256:a9b522db163bc8ec68d9fd91f5cde481109f737d81276914f66dc7ddd2f4294a |
+| worker(10 баллов) | docker pull cr.yandex/crpnt321eg8cp4nfqpo0/cloud-hw4-worker:sha256:3b776faf323187d23ed4983a2bee7f6a6a98ad904ce2a15922401252950ea384 |
+| API(10 баллов) | docker pull cr.yandex/crpnt321eg8cp4nfqpo0/cloud-hw4-api:sha256:415bab98267a82293faceed9370f62f8012835492c1d4a2a21517514b166e9ab |
+| Генератор нагрузки(10 баллов) | docker pull cr.yandex/crpnt321eg8cp4nfqpo0/cloud-hw4-load:sha256:4b1f905580296ccf0e5c81e6bdb2876ba194f0ceea3442dad81798176c54afef |
